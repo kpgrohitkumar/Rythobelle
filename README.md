@@ -1,18 +1,66 @@
-
-
 \# Rythobelle 🎵
 
 
 
-\*\*A lightweight, offline-first music player for Android.\*\*
+<p align="center">
+
+&#x20; <img src="screenshots/splash-screen.jpeg" width="120" alt="Rythobelle">
+
+</p>
 
 
 
-Rythobelle is a locally focused music player designed for people who want to enjoy their own music collection without relying on streaming services, subscriptions, or an internet connection.
+<h2 align="center">Your music. Your device. Your experience.</h2>
 
 
 
-Built with native Android technologies, Rythobelle combines a clean, dark interface with useful playback and library-management features.
+<p align="center">
+
+&#x20; A lightweight, offline-first music player for Android.
+
+</p>
+
+
+
+<p align="center">
+
+&#x20; <a href="https://github.com/kpgrohitkumar/Rythobelle/releases/latest">Download APK</a> ·
+
+&#x20; <a href="https://github.com/kpgrohitkumar/Rythobelle/issues">Report an Issue</a>
+
+</p>
+
+
+
+\---
+
+
+
+\## 📱 Screenshots
+
+
+
+| Home | Now Playing |
+
+|:---:|:---:|
+
+| <img src="screenshots/home.jpeg" width="280" alt="Home screen"> | <img src="screenshots/now-playing.jpeg" width="280" alt="Now Playing screen"> |
+
+
+
+| Your Library | Search |
+
+|:---:|:---:|
+
+| <img src="screenshots/library.jpg" width="280" alt="Library screen"> | <img src="screenshots/search.jpg" width="280" alt="Search screen"> |
+
+
+
+| Equalizer | Play Queue |
+
+|:---:|:---:|
+
+| <img src="screenshots/equalizer.jpg" width="280" alt="Equalizer screen"> | <img src="screenshots/play-queue.jpg" width="280" alt="Play Queue screen"> |
 
 
 
@@ -22,7 +70,7 @@ Built with native Android technologies, Rythobelle combines a clean, dark interf
 
 \- 🎵 Automatic local music scanning
 
-\- 🔍 Search your music library
+\- 🔍 Search songs, artists and albums
 
 \- 📁 Browse music by folders
 
@@ -54,9 +102,27 @@ Built with native Android technologies, Rythobelle combines a clean, dark interf
 
 
 
-\- Minimum Android version: Android 13 (API 33)
+\- Android 13 and above
 
-\- Target Android version: Android 15 (API 35)
+\- Minimum SDK: 33
+
+\- Target SDK: 35
+
+
+
+\## 📦 Installation
+
+
+
+1\. Visit the \[Releases](https://github.com/kpgrohitkumar/Rythobelle/releases) page.
+
+2\. Download the latest `Rythobelle.apk`.
+
+3\. Open the downloaded APK on your Android device.
+
+4\. Allow installation from that source if Android asks.
+
+5\. Install and enjoy your music!
 
 
 
@@ -80,29 +146,15 @@ Built with native Android technologies, Rythobelle combines a clean, dark interf
 
 
 
-\## 📦 Installation
-
-
-
-1\. Download the APK from the \[Releases](../../releases) section.
-
-2\. Open the downloaded APK on your Android device.
-
-3\. Allow installation from that source if Android asks.
-
-4\. Install and grant the required audio permission.
-
-
-
 \## 🔒 Privacy
 
 
 
-Rythobelle is designed for offline, local music playback.
+Rythobelle is designed around local music playback. It does not require a streaming account or subscription.
 
 
 
-Your music library is accessed locally on your device. The app does not require a streaming account or subscription.
+Your music library is accessed locally on your device.
 
 
 
@@ -114,7 +166,7 @@ Rythobelle is licensed under the \*\*PolyForm Noncommercial License 1.0.0\*\*.
 
 
 
-Personal and noncommercial use and modification are permitted under the licence terms. Commercial use is restricted.
+Personal and other permitted noncommercial uses are allowed under the licence terms. Commercial use is restricted.
 
 
 
@@ -122,11 +174,17 @@ See \[LICENSE](LICENSE) for the complete terms.
 
 
 
-\## 👨‍💻 Development
+\## 🤝 Feedback
 
 
 
-Contributions and suggestions are welcome, provided they comply with the project licence.
+Found a bug or have an idea?
+
+
+
+\- \[Open an issue](https://github.com/kpgrohitkumar/Rythobelle/issues)
+
+\- Share your suggestions and feedback.
 
 
 
@@ -134,7 +192,9 @@ Contributions and suggestions are welcome, provided they comply with the project
 
 
 
-Made with 🎵 and curiosity.
+<p align="center">
 
+&#x20; Made with 🎵 and curiosity.
 
+</p>
 
