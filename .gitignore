@@ -1,0 +1,34 @@
+
+# Android / Gradle build outputs
+.gradle/
+**/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+
+# Signing credentials — NEVER upload these
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Local environment
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# APK / AAB release binaries
+*.apk
+*.aab
+
+# R8 / ProGuard generated outputs
+mapping.txt
+usage.txt
+seeds.txt
+configuration.txt

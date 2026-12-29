@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Rythobelle</string>
+    <string name="app_edition">%1$s   •   1.1</string>
+    <string name="eq_enabled">Enable equalizer</string>
+    <string name="band_level">%1$.1f dB</string>
+    <string name="lyrics_empty">No embedded lyrics found. Tap + to link a local .lrc or .txt file.</string>
+</resources>
