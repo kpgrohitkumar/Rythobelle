@@ -174,6 +174,34 @@ See \[LICENSE](LICENSE) for the complete terms.
 
 
 
+
+
+\## ☕ Support Rythobelle
+
+
+
+Enjoying Rythobelle? If you find this project useful and would like to support its continued development, consider buying me a coffee!
+
+
+
+Your support is voluntary and genuinely appreciated. ❤️
+
+
+
+<a href="https://buymeacoffee.com/kpgrohitkumar" target="\_blank">
+
+&#x20; <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" 
+
+&#x20;      alt="Buy Me A Coffee" 
+
+&#x20;      height="50">
+
+</a>
+
+
+
+
+
 \## 🤝 Feedback
 
 
